@@ -11,8 +11,8 @@ A real-time N-body gravitational simulation built with Python and Pygame.
 
 ---
 
-**Author:** Nils DONTOT  
-**Repository:** [github.com/NilsDontot/GravityEngine](https://github.com/NilsDontot/GravityEngine)  
+**Author:** Nils DONTOT  (Nitr0xis)
+**Repository:** [github.com/Nitr0xis/GravityEngine](https://github.com/Nitr0xis/GravityEngine)  
 **Email:** [nils.dontot.pro@gmail.com](mailto:nils.dontot.pro@gmail.com)
 
 ---
@@ -42,7 +42,7 @@ Every previous changes are avaiable in [ROADMAP.md](ROADMAP.md).
 
 Gravity Engine is an interactive physics simulation that allows you to create and observe celestial bodies interacting under Newtonian gravity. Watch bodies orbit, collide, and merge in real-time with adjustable parameters and visualization options.
 
-**Developed by Nils DONTOT** - [GitHub Profile](https://github.com/NilsDontot)
+**Developed by Nils DONTOT** - [GitHub Profile](https://github.com/Nitr0xis)
 
 ![Gravity Engine Demo](assets/demo.gif) *(A demo gif will soon be added)*
 
@@ -384,14 +384,14 @@ See [LICENSE](LICENSE) for the full license text.
 **Nils DONTOT**
 
 - 📧 Email: [nils.dontot.pro@gmail.com](mailto:nils.dontot.pro@gmail.com)
-- 🐙 GitHub: [@NilsDontot](https://github.com/NilsDontot)
-- 🔗 Repository: [github.com/NilsDontot/GravityEngine](https://github.com/NilsDontot/GravityEngine)
+- 🐙 GitHub: [@NilsDontot](https://github.com/Nitr0xis)
+- 🔗 Repository: [github.com/NilsDontot/GravityEngine](https://github.com/Nitr0xis/GravityEngine)
 
 ## 🙏 Acknowledgments
 
 - Built with [Pygame](https://www.pygame.org/)
 - Inspired by classical N-body simulations
-- Developed by [Nils DONTOT](https://github.com/NilsDontot)
+- Developed by [Nils DONTOT](https://github.com/Nitr0xis)
 
 ## 📸 Screenshots
 
